@@ -35,6 +35,12 @@
             "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
             "Id": "com.tnodes.battle.royal.tps.shooter.multiplayer"
         }
+		,
+	{
+            "AppTitle": "Soccer",
+            "IconUrl": "https://i.ibb.co/xtyjG1J8/Soccer-CPLandscape.png",
+            "Id": "com.tnodes.football.soccor.world.cup"
+        }
 	    
     ],
 
@@ -50,7 +56,26 @@
             "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
             "Id": "757755768"
         }
+		,
+	{
+            "AppTitle": "Vegas Gangster",
+            "IconUrl": "https://i.ibb.co/VW5McFnQ/Vegas-CPLandscape.png",
+            "Id": "6757784280"
+        }
+		,
+	 {
+            "AppTitle": "Odd Job Simulator",
+            "IconUrl": "https://i.ibb.co/wFL9W3YD/CPLandscape.png",
+            "Id": "6748719608"
+        }
+		,
+	{
+            "AppTitle": "Soccer",
+            "IconUrl": "https://i.ibb.co/xtyjG1J8/Soccer-CPLandscape.png",
+            "Id": "6751538427"
+        }
     ]
 }
+
 
 
