@@ -1,5 +1,5 @@
 {
-    "Version": 6,
+    "Version": 7,
 
     "AppsList-Android": [
 	{
@@ -17,11 +17,40 @@
             "IconUrl": "https://i.ibb.co/XxMXqjcL/CPLandscape.png",
             "Id": "com.tnodes.city.bus.simulator.open.world"
         }
+		,
+	{
+            "AppTitle": "Animal Runner",
+            "IconUrl": "https://i.ibb.co/svQXdKkv/Animal-CPLandscape2.png",
+            "Id": "com.tnodes.runner.cute.animal"
+        }
+		,
+	{
+            "AppTitle": "Vegas Gangster",
+            "IconUrl": "https://i.ibb.co/VW5McFnQ/Vegas-CPLandscape.png",
+            "Id": "com.tnodes.vegas.gangster.revenge.story"
+        }
+		,
+	{
+            "AppTitle": "TPS Shooting",
+            "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
+            "Id": "com.tnodes.battle.royal.tps.shooter.multiplayer"
+        }
 	    
     ],
 
     "AppsList-iOS": [
-       
+       {
+            "AppTitle": "Animal Runner",
+            "IconUrl": "https://i.ibb.co/svQXdKkv/Animal-CPLandscape2.png",
+            "Id": "6757705817"
+        }
+		,
+		{
+            "AppTitle": "TPS Shooting",
+            "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
+            "Id": "757755768"
+        }
     ]
 }
+
 
