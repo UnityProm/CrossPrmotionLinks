@@ -1,81 +1,157 @@
 {
-    "Version": 7,
-
+    "Version": 8,
     "AppsList-Android": [
-	{
+        {
             "AppTitle": "Pet Doctor",
-            "IconUrl": "https://i.ibb.co/FqT7w4r/Cross-Promo-Pet-Doc-Landscape.jpg",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/pet-doctor.jpg",
             "Id": "com.tgames.pet.doctor.hospital.tycoon.veterinary"
         },
-	 {
-            "AppTitle": "Odd Job Simulator",
-            "IconUrl": "https://i.ibb.co/wFL9W3YD/CPLandscape.png",
+        {
+            "AppTitle": "Driver Life",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/driver-life.jpg",
             "Id": "com.tnodes.odd.job.simulator.open.world"
         },
-	{
-            "AppTitle": "City Bus",
-            "IconUrl": "https://i.ibb.co/XxMXqjcL/CPLandscape.png",
+        {
+            "AppTitle": "Route Hero",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/route-hero.jpg",
             "Id": "com.tnodes.city.bus.simulator.open.world"
-        }
-		,
-	{
+        },
+        {
             "AppTitle": "Animal Runner",
-            "IconUrl": "https://i.ibb.co/svQXdKkv/Animal-CPLandscape2.png",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/animal-runner.jpg",
             "Id": "com.tnodes.runner.cute.animal"
-        }
-		,
-	{
+        },
+        {
             "AppTitle": "Vegas Gangster",
-            "IconUrl": "https://i.ibb.co/VW5McFnQ/Vegas-CPLandscape.png",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/vegas-gangster.jpg",
             "Id": "com.tnodes.vegas.gangster.revenge.story"
-        }
-		,
-	{
-            "AppTitle": "TPS Shooting",
-            "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
-            "Id": "com.tnodes.battle.royal.tps.shooter.multiplayer"
-        }
-		,
-	{
-            "AppTitle": "Soccer",
-            "IconUrl": "https://i.ibb.co/xtyjG1J8/Soccer-CPLandscape.png",
+        },
+        {
+            "AppTitle": "Battle Royale Gun Warfare",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/battle-royale-gun-warfare.jpg",
+            "Id": "com.gamli.battleroyale.strike.multiplayer.tps.fps"
+        },
+        {
+            "AppTitle": "Soccer Star",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/soccer-star.jpg",
             "Id": "com.tnodes.football.soccor.world.cup"
+        },
+        {
+            "AppTitle": "Gravity Switch",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/gravity-switch.jpg",
+            "Id": "com.tnodes.gravity.switch.cube.puzzle"
+        },
+        {
+            "AppTitle": "Iron Strike",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/iron-strike.jpg",
+            "Id": "com.gs.shooter.fps.tps.battle.royal"
+        },
+        {
+            "AppTitle": "Caravan Match",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/caravan-match.jpg",
+            "Id": "com.tnodes.caravan.match"
+        },
+        {
+            "AppTitle": "US Police Car Chase",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/us-police-car-chase.jpg",
+            "Id": "com.gs.uspolice.car.chase.openworld"
+        },
+        {
+            "AppTitle": "Park Lines",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/park-lines.jpg",
+            "Id": "com.tnodes.park.lines"
+        },
+        {
+            "AppTitle": "Jelly Cube",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/jelly-cube.jpg",
+            "Id": "com.gamlistudio.jellycube.logicpuzzle"
+        },
+        {
+            "AppTitle": "Brickly",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/brickly.jpg",
+            "Id": "com.tnodes.brickly"
+        },
+        {
+            "AppTitle": "Cop Duty",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/cop-duty.jpg",
+            "Id": "com.tnodes.ninja.superhero"
+        },
+        {
+            "AppTitle": "Caravan Bazaar",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/caravan-bazaar.jpg",
+            "Id": "com.tnodes.caravan.bazaar"
+        },
+        {
+            "AppTitle": "Jelly Melt",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/jelly-melt.jpg",
+            "Id": "com.tnodes.jelly.melt"
+        },
+        {
+            "AppTitle": "Box Up",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/box-up.jpg",
+            "Id": "com.tnodes.box.up"
         }
-	    
     ],
-
     "AppsList-iOS": [
-       {
+        {
             "AppTitle": "Animal Runner",
-            "IconUrl": "https://i.ibb.co/svQXdKkv/Animal-CPLandscape2.png",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/animal-runner.jpg",
             "Id": "6757705817"
-        }
-		,
-		{
-            "AppTitle": "TPS Shooting",
-            "IconUrl": "https://i.ibb.co/dwj65PFJ/TPSCPLandscape.png",
-            "Id": "757755768"
-        }
-		,
-	{
+        },
+        {
+            "AppTitle": "Battle Royale Gun Warfare",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/battle-royale-gun-warfare.jpg",
+            "Id": "6820716533"
+        },
+        {
             "AppTitle": "Vegas Gangster",
-            "IconUrl": "https://i.ibb.co/VW5McFnQ/Vegas-CPLandscape.png",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/vegas-gangster.jpg",
             "Id": "6757784280"
-        }
-		,
-	 {
-            "AppTitle": "Odd Job Simulator",
-            "IconUrl": "https://i.ibb.co/wFL9W3YD/CPLandscape.png",
+        },
+        {
+            "AppTitle": "Driver Simulator",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/driver-life.jpg",
             "Id": "6748719608"
-        }
-		,
-	{
-            "AppTitle": "Soccer",
-            "IconUrl": "https://i.ibb.co/xtyjG1J8/Soccer-CPLandscape.png",
+        },
+        {
+            "AppTitle": "Goal Rush",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/goal-rush.jpg",
             "Id": "6751538427"
+        },
+        {
+            "AppTitle": "Pet Doctor",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/pet-doctor.jpg",
+            "Id": "6503211634"
+        },
+        {
+            "AppTitle": "Iron Trigger",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/iron-trigger.jpg",
+            "Id": "6846171802"
+        },
+        {
+            "AppTitle": "Police Simulator",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/cop-duty.jpg",
+            "Id": "6755235471"
+        },
+        {
+            "AppTitle": "Caravan Match",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/caravan-match.jpg",
+            "Id": "6827101334"
+        },
+        {
+            "AppTitle": "Jelly Melt",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/jelly-melt.jpg",
+            "Id": "6840337653"
+        },
+        {
+            "AppTitle": "Gravity Switch",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/gravity-switch.jpg",
+            "Id": "6825790831"
+        },
+        {
+            "AppTitle": "Park Lines",
+            "IconUrl": "https://raw.githubusercontent.com/UnityProm/CrossPrmotionLinks/fb6251e20267a7a75e9dcbfcdbdd67b0e130352d/banners/v8/park-lines.jpg",
+            "Id": "6842007638"
         }
     ]
 }
-
-
-
